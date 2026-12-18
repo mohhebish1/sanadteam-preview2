@@ -10,6 +10,21 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Mosque_Jamek.jpg/960px-Mosque_Jamek.jpg"
  },
  {
+  "slug": "zahir-mosque",
+  "ar": "مسجد الزاهر",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/MasjidZahir.jpg/960px-MasjidZahir.jpg"
+ },
+ {
+  "slug": "ubudiah-mosque",
+  "ar": "مسجد أبودية",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Ubudiah_Mosque%2C_circa_2023.jpg/960px-Ubudiah_Mosque%2C_circa_2023.jpg"
+ },
+ {
+  "slug": "sultan-abu-bakar-state-mosque",
+  "ar": "مسجد السلطان أبو بكر",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sultan_Abu_Bakar_State_Mosque.jpg/960px-Sultan_Abu_Bakar_State_Mosque.jpg"
+ },
+ {
   "slug": "petronas-towers",
   "ar": "برجَي بتروناس",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kuala_Lumpur%2C_Malaysia%2C_Petronas_Towers_at_night%2C_glitter.jpg/960px-Kuala_Lumpur%2C_Malaysia%2C_Petronas_Towers_at_night%2C_glitter.jpg"
