@@ -15,9 +15,19 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kampung_Hulu_Mosque.JPG/960px-Kampung_Hulu_Mosque.JPG"
  },
  {
+  "slug": "tengkera-mosque",
+  "ar": "مسجد تنغكيرا",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tranquerah_Mosque.JPG/960px-Tranquerah_Mosque.JPG"
+ },
+ {
   "slug": "kapitan-keling-mosque",
   "ar": "مسجد كابيتان كيلينغ",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kapitan_Keling_Mosque.jpg/960px-Kapitan_Keling_Mosque.jpg"
+ },
+ {
+  "slug": "acheen-street-mosque",
+  "ar": "مسجد شارع آتشيه",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Penang_Malaysia_Lebuh-Aceh-Mosque-01.jpg/960px-Penang_Malaysia_Lebuh-Aceh-Mosque-01.jpg"
  },
  {
   "slug": "masjid-jamek",
