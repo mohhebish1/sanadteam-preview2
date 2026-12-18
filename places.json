@@ -1,33 +1,18 @@
 [
  {
-  "slug": "kampung-laut-mosque",
-  "ar": "مسجد كامبونغ لاوت",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Masjid_Kampung_Laut%2C_Nilampuri%2C_Kelantan%2C_Malaysia.jpg/960px-Masjid_Kampung_Laut%2C_Nilampuri%2C_Kelantan%2C_Malaysia.jpg"
+  "slug": "petronas-towers",
+  "ar": "برجَي بتروناس",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kuala_Lumpur%2C_Malaysia%2C_Petronas_Towers_at_night%2C_glitter.jpg/960px-Kuala_Lumpur%2C_Malaysia%2C_Petronas_Towers_at_night%2C_glitter.jpg"
  },
  {
-  "slug": "kampung-kling-mosque",
-  "ar": "مسجد كامبونغ كلينغ",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Masjid-Kampung-Kling-2326.jpg/960px-Masjid-Kampung-Kling-2326.jpg"
- },
- {
-  "slug": "kampung-hulu-mosque",
-  "ar": "مسجد كامبونغ هولو",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kampung_Hulu_Mosque.JPG/960px-Kampung_Hulu_Mosque.JPG"
- },
- {
-  "slug": "tengkera-mosque",
-  "ar": "مسجد تنغكيرا",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tranquerah_Mosque.JPG/960px-Tranquerah_Mosque.JPG"
+  "slug": "batu-caves",
+  "ar": "كهوف باتو",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg"
  },
  {
   "slug": "kapitan-keling-mosque",
   "ar": "مسجد كابيتان كيلينغ",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ac/Kapitan_Keling_Mosque.jpg/960px-Kapitan_Keling_Mosque.jpg"
- },
- {
-  "slug": "acheen-street-mosque",
-  "ar": "مسجد شارع آتشيه",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Penang_Malaysia_Lebuh-Aceh-Mosque-01.jpg/960px-Penang_Malaysia_Lebuh-Aceh-Mosque-01.jpg"
  },
  {
   "slug": "masjid-jamek",
@@ -50,14 +35,19 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/Sultan_Abu_Bakar_State_Mosque.jpg/960px-Sultan_Abu_Bakar_State_Mosque.jpg"
  },
  {
-  "slug": "petronas-towers",
-  "ar": "برجَي بتروناس",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Kuala_Lumpur%2C_Malaysia%2C_Petronas_Towers_at_night%2C_glitter.jpg/960px-Kuala_Lumpur%2C_Malaysia%2C_Petronas_Towers_at_night%2C_glitter.jpg"
+  "slug": "kampung-laut-mosque",
+  "ar": "مسجد كامبونغ لاوت",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/7/72/Masjid_Kampung_Laut%2C_Nilampuri%2C_Kelantan%2C_Malaysia.jpg"
  },
  {
-  "slug": "batu-caves",
-  "ar": "كهوف باتو",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Batu_Caves_stairs_2022-05.jpg/960px-Batu_Caves_stairs_2022-05.jpg"
+  "slug": "kampung-kling-mosque",
+  "ar": "مسجد كامبونغ كلينغ",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Masjid-Kampung-Kling-2326.jpg/960px-Masjid-Kampung-Kling-2326.jpg"
+ },
+ {
+  "slug": "kampung-hulu-mosque",
+  "ar": "مسجد كامبونغ هولو",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Kampung_Hulu_Mosque.JPG/960px-Kampung_Hulu_Mosque.JPG"
  },
  {
   "slug": "sultan-abdul-samad-building",
@@ -72,17 +62,12 @@
  {
   "slug": "christ-church-malacca",
   "ar": "كنيسة المسيح في ملقا",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/Firstchurchmelaka.JPG/960px-Firstchurchmelaka.JPG"
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/01/Firstchurchmelaka.JPG"
  },
  {
   "slug": "kek-lok-si",
   "ar": "معبد كيك لوك سي",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/Kek_Lok_Si_at_dusk.jpg/960px-Kek_Lok_Si_at_dusk.jpg"
- },
- {
-  "slug": "george-town-penang",
-  "ar": "جورج تاون",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg/960px-Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg"
  },
  {
   "slug": "penang-hill",
@@ -92,7 +77,7 @@
  {
   "slug": "langkawi-sky-bridge",
   "ar": "جسر لنكاوي المعلق",
-  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Langkawi_sky_bridge.jpg/960px-Langkawi_sky_bridge.jpg"
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Langkawi_sky_bridge.jpg"
  },
  {
   "slug": "mount-kinabalu",
@@ -100,9 +85,14 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg/960px-Kinabalu_Sabah_Borneo_Kampong_Kundasang_panorama_2.jpg"
  },
  {
+  "slug": "george-town-penang",
+  "ar": "جورج تاون",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg/960px-Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg"
+ },
+ {
   "slug": "gunung-mulu-national-park",
   "ar": "حديقة غونونغ مولو",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Mulu.JPG"
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Access_to_Deer_Cave%2C_Sarawak%2C_April_2025_02.jpg/960px-Access_to_Deer_Cave%2C_Sarawak%2C_April_2025_02.jpg"
  },
  {
   "slug": "taman-negara",
@@ -113,5 +103,25 @@
   "slug": "sipadan",
   "ar": "جزيرة سيبادان",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Pulau_Sipadan.jpg/960px-Pulau_Sipadan.jpg"
+ },
+ {
+  "slug": "tengkera-mosque",
+  "ar": "مسجد تنغكيرا",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6a/Tranquerah_Mosque.JPG/960px-Tranquerah_Mosque.JPG"
+ },
+ {
+  "slug": "acheen-street-mosque",
+  "ar": "مسجد شارع آتشيه",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Penang_Malaysia_Lebuh-Aceh-Mosque-01.jpg/960px-Penang_Malaysia_Lebuh-Aceh-Mosque-01.jpg"
+ },
+ {
+  "slug": "merdeka-118",
+  "ar": "ميرديكا 118",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/The_Merdeka_118_alongside_the_KL_Tower_on_its_right.jpg/960px-The_Merdeka_118_alongside_the_KL_Tower_on_its_right.jpg"
+ },
+ {
+  "slug": "kuala-lumpur-tower",
+  "ar": "برج كوالالمبور",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Sky_Deck_at_Kuala_Lumpur_Tower_%28Menara_KL%29%2C_Malaysia_on_28_July_2020_at_172320.jpg/960px-Sky_Deck_at_Kuala_Lumpur_Tower_%28Menara_KL%29%2C_Malaysia_on_28_July_2020_at_172320.jpg"
  }
 ]
