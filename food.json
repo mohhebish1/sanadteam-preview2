@@ -30,11 +30,6 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Otak-otak_Jakarta.JPG/960px-Otak-otak_Jakarta.JPG"
  },
  {
-  "slug": "char-kway-teow",
-  "ar": "تشار كواي تياو",
-  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Char_kway_teow.jpg"
- },
- {
   "slug": "ikan-bakar",
   "ar": "إيكان باكار",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gurame_bakar_kecap_2.JPG/960px-Gurame_bakar_kecap_2.JPG"
@@ -53,5 +48,65 @@
   "slug": "seri-muka",
   "ar": "كويه سيري موكا",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Seri_Muka1.JPG/960px-Seri_Muka1.JPG"
+ },
+ {
+  "slug": "char-kway-teow",
+  "ar": "تشار كواي تياو",
+  "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Char_kway_teow.jpg"
+ },
+ {
+  "slug": "bak-kut-teh",
+  "ar": "باك كوت تيه",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Song_Fa_Bak_Kut_Teh%2C_New_Bridge_Rd%2C_Singapore_%282023%29_06.jpg/960px-Song_Fa_Bak_Kut_Teh%2C_New_Bridge_Rd%2C_Singapore_%282023%29_06.jpg"
+ },
+ {
+  "slug": "hainanese-chicken-rice",
+  "ar": "أرز الدجاج الهايناني",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Hainanese_Chicken_Rice.jpg/960px-Hainanese_Chicken_Rice.jpg"
+ },
+ {
+  "slug": "curry-mee",
+  "ar": "كاري مي",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Malaysian_noodles-Curry_Mee-01.jpg/960px-Malaysian_noodles-Curry_Mee-01.jpg"
+ },
+ {
+  "slug": "popiah",
+  "ar": "بوبياه",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/LunBhia.jpg/960px-LunBhia.jpg"
+ },
+ {
+  "slug": "roti-canai",
+  "ar": "روتي تشاناي",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/YosriRotiCanai.jpg/960px-YosriRotiCanai.jpg"
+ },
+ {
+  "slug": "nasi-kandar",
+  "ar": "ناسي كاندار",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_plate_of_Nasi_Kandar.jpg/960px-A_plate_of_Nasi_Kandar.jpg"
+ },
+ {
+  "slug": "thosai",
+  "ar": "التوساي",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg/960px-Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg"
+ },
+ {
+  "slug": "teh-tarik",
+  "ar": "تيه تاريك",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/Teh_Tarik_at_the_Iskandar_Curry_House_at_One_Riverside_%28DSCF0286%29.jpg/960px-Teh_Tarik_at_the_Iskandar_Curry_House_at_One_Riverside_%28DSCF0286%29.jpg"
+ },
+ {
+  "slug": "fish-head-curry",
+  "ar": "كاري رأس السمك",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Fisheadcurry.JPG/960px-Fisheadcurry.JPG"
+ },
+ {
+  "slug": "mee-goreng",
+  "ar": "مي غورينغ ماماك",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kampung_Bukit_Jagong%2C_Pendang_20240917_172701.jpg/960px-Kampung_Bukit_Jagong%2C_Pendang_20240917_172701.jpg"
+ },
+ {
+  "slug": "cendol",
+  "ar": "تشيندول",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kampung_Paya_Jaras_Tengah%2C_Selangor_20250112_111330.jpg/960px-Kampung_Paya_Jaras_Tengah%2C_Selangor_20250112_111330.jpg"
  }
 ]
