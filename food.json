@@ -85,6 +85,11 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/A_plate_of_Nasi_Kandar.jpg/960px-A_plate_of_Nasi_Kandar.jpg"
  },
  {
+  "slug": "murtabak",
+  "ar": "مورتاباك",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Murtabak.jpg/960px-Murtabak.jpg"
+ },
+ {
   "slug": "thosai",
   "ar": "التوساي",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg/960px-Dosa_at_Sri_Ganesha_Restauran%2C_Bangkok_%2844570742744%29.jpg"
@@ -105,8 +110,23 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/Kampung_Bukit_Jagong%2C_Pendang_20240917_172701.jpg/960px-Kampung_Bukit_Jagong%2C_Pendang_20240917_172701.jpg"
  },
  {
+  "slug": "biryani",
+  "ar": "ناسي بيرياني",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/%22Hyderabadi_Dum_Biryani%22.jpg/960px-%22Hyderabadi_Dum_Biryani%22.jpg"
+ },
+ {
+  "slug": "asam-laksa",
+  "ar": "أسام لاكسة",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nyonya_Laksa.jpg/960px-Nyonya_Laksa.jpg"
+ },
+ {
   "slug": "cendol",
   "ar": "تشيندول",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Kampung_Paya_Jaras_Tengah%2C_Selangor_20250112_111330.jpg/960px-Kampung_Paya_Jaras_Tengah%2C_Selangor_20250112_111330.jpg"
+ },
+ {
+  "slug": "kuih-lapis",
+  "ar": "كويه لابيس",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Kue_Lapis.jpg/960px-Kue_Lapis.jpg"
  }
 ]
