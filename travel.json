@@ -10,6 +10,11 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c3/Bank_Negara_Malaysia.JPG/960px-Bank_Negara_Malaysia.JPG"
  },
  {
+  "slug": "sim-and-internet",
+  "ar": "الشريحة والإنترنت",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Maxis_Centre_TOC_-_panoramio.jpg/960px-Maxis_Centre_TOC_-_panoramio.jpg"
+ },
+ {
   "slug": "getting-around",
   "ar": "المواصلات والتطبيقات",
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/1/19/Rapid_KL_Scomi_SUTRA_4-car_monorail_train_passing_Wisma_Tun_Sambanthan_%28261101%29_01.jpg"
@@ -18,5 +23,20 @@
   "slug": "weather-clothes-and-packing",
   "ar": "الجو واللبس وقائمة الشنطة",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/84/Kuala_Lumpur%2C_Malaysia%2C_Tropical_rain_in_KLCC.jpg/960px-Kuala_Lumpur%2C_Malaysia%2C_Tropical_rain_in_KLCC.jpg"
+ },
+ {
+  "slug": "halal-food-and-prayer",
+  "ar": "الأكل الحلال والصلاة",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Iskandar_Malaysia_Food_Court.jpg/960px-Iskandar_Malaysia_Food_Court.jpg"
+ },
+ {
+  "slug": "where-to-stay",
+  "ar": "السكن والمناطق",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Swiss_Garden_Hotel_Bukit_Bintang.jpg/960px-Swiss_Garden_Hotel_Bukit_Bintang.jpg"
+ },
+ {
+  "slug": "health-and-safety",
+  "ar": "الصحة والسلامة",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Kuala_Lumpur_Hospital.JPG/960px-Kuala_Lumpur_Hospital.JPG"
  }
 ]
