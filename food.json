@@ -25,6 +25,11 @@
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Sate_Udang.JPG/960px-Sate_Udang.JPG"
  },
  {
+  "slug": "laksa-johor",
+  "ar": "لاكسة جوهور",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Johor_laksa.JPG/960px-Johor_laksa.JPG"
+ },
+ {
   "slug": "otak-otak",
   "ar": "أوتاك أوتاك",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Otak-otak_Jakarta.JPG/960px-Otak-otak_Jakarta.JPG"
@@ -33,6 +38,11 @@
   "slug": "ikan-bakar",
   "ar": "إيكان باكار",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Gurame_bakar_kecap_2.JPG/960px-Gurame_bakar_kecap_2.JPG"
+ },
+ {
+  "slug": "ayam-percik",
+  "ar": "أيام بيرشيك",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2b/Ayam_Percik.jpg/960px-Ayam_Percik.jpg"
  },
  {
   "slug": "keropok-lekor",
@@ -55,6 +65,11 @@
   "thumb": "https://upload.wikimedia.org/wikipedia/commons/0/04/Char_kway_teow.jpg"
  },
  {
+  "slug": "hokkien-mee",
+  "ar": "هوكين مي",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Newton_HokkienMee.JPG/960px-Newton_HokkienMee.JPG"
+ },
+ {
   "slug": "bak-kut-teh",
   "ar": "باك كوت تيه",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Song_Fa_Bak_Kut_Teh%2C_New_Bridge_Rd%2C_Singapore_%282023%29_06.jpg/960px-Song_Fa_Bak_Kut_Teh%2C_New_Bridge_Rd%2C_Singapore_%282023%29_06.jpg"
@@ -63,6 +78,11 @@
   "slug": "hainanese-chicken-rice",
   "ar": "أرز الدجاج الهايناني",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Hainanese_Chicken_Rice.jpg/960px-Hainanese_Chicken_Rice.jpg"
+ },
+ {
+  "slug": "wantan-mee",
+  "ar": "وانتان مي",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/Wonton_Noodles_with_Pig_Trotters_Braised_With_Fermented_Beancurd.jpg/960px-Wonton_Noodles_with_Pig_Trotters_Braised_With_Fermented_Beancurd.jpg"
  },
  {
   "slug": "curry-mee",
@@ -98,6 +118,11 @@
   "slug": "murtabak",
   "ar": "مورتاباك",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Murtabak.jpg/960px-Murtabak.jpg"
+ },
+ {
+  "slug": "banana-leaf-rice",
+  "ar": "أرز ورق الموز",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/74/Banana-leaf-1.JPG/960px-Banana-leaf-1.JPG"
  },
  {
   "slug": "thosai",
@@ -138,6 +163,11 @@
   "slug": "asam-laksa",
   "ar": "أسام لاكسة",
   "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/Nyonya_Laksa.jpg/960px-Nyonya_Laksa.jpg"
+ },
+ {
+  "slug": "nyonya-laksa",
+  "ar": "لاكسة نيونيا",
+  "thumb": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Katong_laksa_and_otah.JPG/960px-Katong_laksa_and_otah.JPG"
  },
  {
   "slug": "cendol",
